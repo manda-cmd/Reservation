@@ -1,0 +1,47 @@
+{
+  "users": [
+    {
+      "id": "1",
+      "name": "alex",
+      "email": "alex@gmail.com"
+    },
+    {
+      "id": "2",
+      "name": "Mariam",
+      "email": "mariam@gmail.com"
+    }
+  ],
+  "reservations": [
+    {
+      "id": "1769492917428",
+      "date": 1769492917428,
+      "nomComplet": "AMA Ali",
+      "numero": "7851696",
+      "numeroCNI": "56498529849641",
+      "duree": "45",
+      "statut": "Confirmée",
+      "chambre": {
+        "id": 1,
+        "type": "Piece simple",
+        "prix": 50000
+      }
+    }
+  ],
+  "services": [
+    {
+      "id": "1",
+      "nom": "Chambree de sommeil",
+      "description": "Dormez sans soucis"
+    },
+    {
+      "id": "2",
+      "nom": "Restaurant",
+      "description": "Mangez sans soucis"
+    },
+    {
+      "id": "3",
+      "nom": "Sport",
+      "description": "Jouez sans soucis"
+    }
+  ]
+}
