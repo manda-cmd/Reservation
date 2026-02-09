@@ -1,11 +1,11 @@
 import React from 'react'
 import { BrowserRouter, Routes, Route, Link } from 'react-router-dom'  
-import Reservation from './pages/reservation'
-import Contact from './pages/Contact'
-import NotFound from './pages/NotFound'
-import Services from './pages/Services'
-import ServiceDetails from './pages/ServiceDetails'
-import './App.css'
+import Reservation from "./pages/reservation"
+import Contact from "./pages/Contact"
+import NotFound from "./pages/NotFound"
+import Services from "./pages/Services"
+import ServiceDetails from "./pages/ServiceDetails"
+import "./App.css"
 
 const App = () => {
   return (
